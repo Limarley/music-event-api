@@ -10,7 +10,7 @@ import org.springframework.stereotype.Component;
 public class ArtistMapper {
 
     @NonNull
-    public Artist toEntity(@NonNull ArtistRequest request) {
+    public Artist toEntity(ArtistRequest request) {
         return Artist.builder()
                 .name(request.getName())
                 .stageName(request.getStageName())
